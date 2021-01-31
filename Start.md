@@ -14,3 +14,5 @@ A starting base map. Uses slightly more complicated routes to get to each diffic
 
 Screenshots:
 ![Spawn location](https://i.imgur.com/wxo8J8h.png)
+![Normal route](https://i.imgur.com/SbljCkC.png)
+![Hard Route](https://i.imgur.com/yLVQ7MM.png)
