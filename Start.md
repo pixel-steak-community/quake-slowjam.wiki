@@ -1,20 +1,18 @@
 # Start Map
 // Todo: This format needs to match that of a map readme 
 
-Author:
+## Author:
 NullPointPaladin
 
-Files:
+## Files:
 SlowJam_Start_NPP.map
 SlowJam_Start_NPP.lit
 SlowJam_Start_NPP.bsp
 
-Description:
+## Description:
 A starting base map. Uses slightly more complicated routes to get to each difficulty including a lock on the teleporter preventing access. A teaching moment for the first map.
 
-Screenshots:
-
-***
+## Screenshots:
 
 **Spawn**
 ![Spawn location](https://i.imgur.com/wxo8J8h.png)
