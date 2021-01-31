@@ -11,8 +11,7 @@ The Quake SlowJam is a Pixelsteak community Jam with no end limit at the moment.
 Suggestions can be made on the PixelSteak discord for the slowjam.
 
 ## Maps:
-`
-#. | Name | Author           | Theme
-1. |Start | NullPointPaladin | Base
-2. |Map 1 | NullPointPaladin | Base?
-`
+
+`#. | Name | Author           | Theme`
+`1. |Start | NullPointPaladin | Base`
+`2. |Map 1 | NullPointPaladin | Base?`
