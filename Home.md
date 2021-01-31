@@ -10,7 +10,7 @@ The Quake SlowJam is a Pixelsteak community Jam with no end limit at the moment.
 
 Suggestions can be made on the PixelSteak discord for the slowjam.
 
-Maps:
+## Maps:
 `
 #. | Name | Author           | Theme
 1. |Start | NullPointPaladin | Base
